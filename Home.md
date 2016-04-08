@@ -1,4 +1,4 @@
-How to use Geo API.
+# How to use Geo API.
 
 Firstly, you need to get an API key [HERE](http://geoapi.ruslan.im).
 
@@ -61,7 +61,7 @@ Here is the list of all available parameters:
 *  isIndependent — responsible for , which is an 
 
 
-Querying.
+# Querying.
 
 By default all data is being found by name of the city. If, however, there's need to find data by anther parameter, you can add query parameter to the base URL.
 
@@ -75,3 +75,7 @@ Here is the list of all available query parameters:
 *  findCitiesByCountryCode — finds all cities by country code
 *  findCitiesByAltName — finds all cities by alternative name
 
+
+Using with Ajax.
+
+If you want to use this API with ajax, be sure to add **&jsoncallback=?** to the base URL.
