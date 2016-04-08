@@ -76,6 +76,6 @@ Here is the list of all available query parameters:
 *  findCitiesByAltName — finds all cities by alternative name
 
 
-Using with Ajax.
+# Using with Ajax.
 
 If you want to use this API with ajax, be sure to add **&jsoncallback=?** to the base URL.
