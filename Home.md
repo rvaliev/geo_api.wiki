@@ -2,7 +2,7 @@ How to use Geo API.
 
 Firstly, you need to get an API key [HERE](http://geoapi.ruslan.im).
 
-Then you can use a base url to get json formatted data:
+Then you can use a base url to get json formatted data. (A base URL will do a search by city name in English)
 
 `http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London`
 
@@ -38,6 +38,28 @@ The json decoded response will look like this:
 ``````
  As you can see there are 17 fields within each array. If you wish to disable some of the fields, then you need to modify a base URL.
 
-For example you don't need [alternative_names], [latitude] and [longitude]. So the URL will look like this:
+For example you don't need **[alternative_names]**, **[latitude]** and **[longitude]**. So the URL will look like this:
 
 `http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
+
+Here is the list of all available parameters:
+*  cityId
+*  altNames
+*  cityLatitude
+*  cityLongitude
+*  countryCode
+*  countryName
+*  cityPopulation
+*  cityTimeZone
+*  cityGmt
+*  cityDst
+*  cityRawOffset
+*  countryDial
+*  currencyNumericCode
+*  currencyAlphaCode
+*  currencyName
+*  isIndependent
+
+
+
+
