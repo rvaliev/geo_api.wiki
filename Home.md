@@ -1,6 +1,6 @@
 # How to use Geo API.
 
-Firstly, you need to get an API key [HERE](http://geoapi.ruslan.im).
+Firstly, you need to get an API key (link will be available soon).
 
 Then you can use a base url to get json formatted data. (A base URL will do a search by city name in English)
 
