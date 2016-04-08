@@ -78,4 +78,4 @@ Here is the list of all available query parameters:
 
 # Using with Ajax.
 
-If you want to use this API with ajax, be sure to add **&jsoncallback=?** to the base URL.
+If you want to use this API with jQuery's getJSON(), be sure to add **&jsoncallback=?** to the base URL.
