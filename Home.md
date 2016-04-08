@@ -43,23 +43,22 @@ For example you don't need **[alternative_names]**, **[latitude]** and **[longit
 `http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
 
 Here is the list of all available parameters:
-*  cityId
-*  altNames
-*  cityLatitude
-*  cityLongitude
-*  countryCode
-*  countryName
-*  cityPopulation
-*  cityTimeZone
-*  cityGmt
-*  cityDst
-*  cityRawOffset
-*  countryDial
-*  currencyNumericCode
-*  currencyAlphaCode
-*  currencyName
-*  isIndependent
-
+*  cityId — responsible for [id], which is an internal record id
+*  altNames — responsible for [alternative_names], which is a list of alternative names separated by ","
+*  cityLatitude — responsible for [latitude], which is a city's latitude
+*  cityLongitude — responsible for [longitude], which is a city's longitude
+*  countryCode — responsible for [country_code], which is an Alpha-2 code from ISO 3166-1 
+*  countryName — responsible for [country_name], which is a full country name
+*  cityPopulation — responsible for , which is an 
+*  cityTimeZone — responsible for , which is an 
+*  cityGmt — responsible for , which is an 
+*  cityDst — responsible for , which is an 
+*  cityRawOffset — responsible for , which is an 
+*  countryDial — responsible for , which is an 
+*  currencyNumericCode — responsible for , which is an 
+*  currencyAlphaCode — responsible for , which is an 
+*  currencyName — responsible for , which is an 
+*  isIndependent — responsible for , which is an 
 
 
 
