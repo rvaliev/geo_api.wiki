@@ -11,7 +11,7 @@ There are 2 required parameters:
 *  data — stands for search data
 
 
-The json decoded response will look like this:
+The response will be in JSON format. The json decoded response will look like this:
 
 ``````Array
 (
