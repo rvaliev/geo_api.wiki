@@ -61,4 +61,12 @@ Here is the list of all available parameters:
 *  isIndependent — responsible for , which is an 
 
 
+Querying.
+
+By default all data is being found by name of the city. If, however, there's need to find data by anther parameter, you can add query parameter to the base URL.
+
+For example you want find all cities within specific timezone, so your url should look like this:
+
+
+
 
