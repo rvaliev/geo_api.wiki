@@ -4,7 +4,7 @@ Firstly, you need to get an API key [HERE](http://geoapi.ruslan.im).
 
 Then you can use a base url to get json formatted data. (A base URL will do a search by city name in English)
 
-`http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London`
+`http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&data=London`
 
 There are 2 required parameters:
 *  key — stands for your API key
@@ -40,7 +40,7 @@ The json decoded response will look like this:
 
 For example you don't need **[alternative_names]**, **[latitude]** and **[longitude]**. So the URL will look like this:
 
-`http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
+`http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
 
 Here is the list of all available parameters:
 *  cityId — responsible for [id], which is an internal record id
@@ -65,8 +65,13 @@ Querying.
 
 By default all data is being found by name of the city. If, however, there's need to find data by anther parameter, you can add query parameter to the base URL.
 
-For example you want find all cities within specific timezone, so your url should look like this:
+For example you want find all cities by alternative name, so your url should look like this:
 
+`http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&query=findCitiesByAltName&data=Москва`
 
+Here is the list of all available query parameters:
 
+*  findCitiesByCountryName — finds all cities by country name
+*  findCitiesByCountryCode — finds all cities by country code
+*  findCitiesByAltName — finds all cities by alternative name
 
