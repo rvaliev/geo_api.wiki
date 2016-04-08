@@ -6,14 +6,36 @@ Firstly, you need to get an API key Here.
 
 Then you can use url to get json formatted data:
 
-> http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London
-
-
 `http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London`
 
-
 There are 2 required parameters:
-1. key
-2. data
+*  key — stands for your API key
+*  data — stands for search data
+
+
+The json decoded response will look like this:
+
+``````Array
+(
+    [0] => Array
+        (
+            [name] => London
+            [id] => 9834
+            [alternative_names] => Landona,London,Londonas,Londono,YXU,leondeon,lndn,lndn  antaryw,londoni,lun dui,lun dun,lwndwn,rondon,Лондон,לונדון,لندن,لندن، انتاریو,لندن، اونٹاریو,ლონდონი,ロンドン,伦敦,런던
+            [latitude] => 42.98339
+            [longitude] => -81.23304
+            [country_code] => CA
+            [country_name] => Canada
+            [population] => 346765
+            [time_zone] => America/Toronto
+            [gmt] => -5.0
+            [dst] => -4.0
+            [raw_offset] => -5
+            [country_dial] => 1
+            [currency_numeric_code] => 124
+            [currency_alphabetic_code] => CAD
+            [currency_name] => Canadian Dollar
+            [is_independent] => Yes
+        ) ... ... ...
 
  
