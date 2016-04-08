@@ -9,11 +9,7 @@ Then you can use url to get json formatted data:
 > http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London
 
 
-
-***
-
-http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London
-***
+`http://geoapi.ruslan.im/data.php?key=R3TQK6GqMeGO7pLRVFlFmpPHuAwb45cyqBWIxqc&data=London`
 
 
 There are 2 required parameters:
