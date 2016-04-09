@@ -43,22 +43,22 @@ For example you don't need **[alternative_names]**, **[latitude]** and **[longit
 `http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
 
 Here is the list of all available parameters:
-*  cityId — responsible for [id], which is an internal record id
-*  altNames — responsible for [alternative_names], which is a list of alternative names separated by ","
-*  cityLatitude — responsible for [latitude], which is a city's latitude
-*  cityLongitude — responsible for [longitude], which is a city's longitude
-*  countryCode — responsible for [country_code], which is an Alpha-2 code from ISO 3166-1 
-*  countryName — responsible for [country_name], which is a full country name
-*  cityPopulation — responsible for , which is an 
-*  cityTimeZone — responsible for , which is an 
-*  cityGmt — responsible for , which is an 
-*  cityDst — responsible for , which is an 
-*  cityRawOffset — responsible for , which is an 
-*  countryDial — responsible for , which is an 
-*  currencyNumericCode — responsible for , which is an 
-*  currencyAlphaCode — responsible for , which is an 
-*  currencyName — responsible for , which is an 
-*  isIndependent — responsible for , which is an 
+*  cityId — responsible for [id], which represents an internal record id
+*  altNames — responsible for [alternative_names], which represents a list of alternative names separated by ","
+*  cityLatitude — responsible for [latitude], which represents a city's latitude
+*  cityLongitude — responsible for [longitude], which represents a city's longitude
+*  countryCode — responsible for [country_code], which represents an Alpha-2 code from ISO 3166-1 
+*  countryName — responsible for [country_name], which represents a full country name
+*  cityPopulation — responsible for [population], which represents a city's population
+*  cityTimeZone — responsible for [time_zone], which represents an alphabetic time zone
+*  cityGmt — responsible for [gmt], which represents a Greenwich Mean Time
+*  cityDst — responsible for [dst], which represents a Daylight saving time 
+*  cityRawOffset — responsible for [raw_offset], which represents a raw time offset without DST
+*  countryDial — responsible for [country_dial], which represents a country code from ITU-T recommendation E.164, sometimes followed by area code
+*  currencyNumericCode — responsible for [currency_numeric_code], which represents an ISO 4217 currency numeric code
+*  currencyAlphaCode — responsible for [currency_alphabetic_code], which represents an ISO 4217 currency alphabetic code
+*  currencyName — responsible for [currency_name], which represents an ISO 4217 currency name
+*  isIndependent — responsible for [is_independent], which represents a country status, based on the CIA World Factbook
 
 
 # Querying.
