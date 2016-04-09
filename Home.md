@@ -71,9 +71,9 @@ For example you want find all cities by alternative name, so your url should loo
 
 Here is the list of all available query parameters:
 
-*  findCitiesByCountryName — finds all cities by country name
-*  findCitiesByCountryCode — finds all cities by country code
-*  findCitiesByAltName — finds all cities by alternative name
+*  **findCitiesByCountryName** — finds all cities by country name
+*  **findCitiesByCountryCode** — finds all cities by country code
+*  **findCitiesByAltName** — finds all cities by alternative name
 
 
 # Using with Ajax.
