@@ -72,7 +72,7 @@ Here is the list of all available parameters:
 *  **isIndependent** — responsible for [is_independent], which represents a country status, based on the CIA World Factbook
 
 
-## Querying in autocomplete.
+
 
 By default all data is being found by name of the city in English. If, however, there's need to find data by another parameter, you can add **query** parameter to the base URL.
 
@@ -98,9 +98,17 @@ There are 2 required parameters:
 *  key — stands for your API key
 *  data — stands for search data
 
+The response in this example will be a JSON object with cities whose name matches to 'London'.
+
+To disable some of the returned fields in JSON object, use the same parameters as in 'Autocomplete' section.
+
+
+## Querying in full match mode.
+
+Querying here happens the same way as described in 'Autocomplete' section but there are more available queries. 
 
 Here is the list of all available query parameters:
 
-*  **findCitiesByCountryName** — finds all cities by country name
-*  **findCitiesByCountryCode** — finds all cities by country code
-*  **findCitiesByAltName** — finds all cities by alternative name
+*  **citiesByCountryName** — finds all cities by country name
+*  **citiesByCountryCode** — finds all cities by country code
+*  **countriesByCurrencyCode** — finds all countries by currency code
