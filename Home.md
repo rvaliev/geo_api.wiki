@@ -13,7 +13,7 @@ There are two ways to search for data:
 
 # Using autocomplete.
 
-For search data by autocompletion use following base URL:
+To search data by autocompletion use following base URL:
 
 `http://geoapi.ruslan.im/v1/autocomplete.php?key=YOUR_API_KEY&data=Lond`
 
@@ -88,7 +88,7 @@ There is just 1 extra query available in autocompletion mode: **findCitiesByAltN
 
 # Using a full match pattern.
 
-For search data by full match pattern use following base URL:
+To search data by full match pattern use following base URL:
 
 `http://geoapi.ruslan.im/v1/fullmatch.php?key=YOUR_API_KEY&data=London`
 
