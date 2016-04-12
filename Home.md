@@ -82,9 +82,7 @@ For example you want find all cities by alternative name, so your url should loo
 
 There is just 1 extra query available in autocompletion mode: **findCitiesByAltName**
 
-## Using with Ajax.
 
-If you want to use this API with jQuery's getJSON(), be sure to add **&jsoncallback=?** to the base URL.
 
 
 
@@ -112,3 +110,9 @@ Here is the list of all available query parameters:
 *  **citiesByCountryName** — finds all cities by country name
 *  **citiesByCountryCode** — finds all cities by country code
 *  **countriesByCurrencyCode** — finds all countries by currency code
+*  **getAllCountries** — just returns list of all countries (using this query the data parameter is not required)
+
+
+# Using with Ajax.
+
+If you want to use this API with jQuery's getJSON(), be sure to add **&jsoncallback=?** to the base URL.
