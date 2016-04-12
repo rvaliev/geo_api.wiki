@@ -8,21 +8,21 @@ Firstly, you need to get an API key [HERE](http://geoapi.ruslan.im).
 
 There are two ways to search for data:
 
-1. Using autocomplete
-2. Using a full match pattern
+1. Using autocomplete — returns list when data parameter contains >= 3 characters.
+2. Using a full match pattern — returns list when data parameter is fully matched.
 
 # Using autocomplete.
 
 For search data by autocompletion use following base URL:
 
-`http://geoapi.ruslan.im/v1/autocomplete.php?key=YOUR_API_KEY&data=London`
+`http://geoapi.ruslan.im/v1/autocomplete.php?key=YOUR_API_KEY&data=Lond`
 
 There are 2 required parameters:
 *  key — stands for your API key
 *  data — stands for search data
 
 
-The response will be in JSON format and the JSON decoded output will look like this:
+The response in this example will be a JSON object with cities whose name starts with 'Lond' and the JSON decoded output will look like this:
 
 ``````Array
 (
@@ -85,3 +85,22 @@ There is just 1 extra query available in autocompletion mode: **findCitiesByAltN
 ## Using with Ajax.
 
 If you want to use this API with jQuery's getJSON(), be sure to add **&jsoncallback=?** to the base URL.
+
+
+
+# Using a full match pattern.
+
+For search data by full match pattern use following base URL:
+
+`http://geoapi.ruslan.im/v1/fullmatch.php?key=YOUR_API_KEY&data=London`
+
+There are 2 required parameters:
+*  key — stands for your API key
+*  data — stands for search data
+
+
+Here is the list of all available query parameters:
+
+*  **findCitiesByCountryName** — finds all cities by country name
+*  **findCitiesByCountryCode** — finds all cities by country code
+*  **findCitiesByAltName** — finds all cities by alternative name
