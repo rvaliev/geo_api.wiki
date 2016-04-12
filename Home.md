@@ -115,7 +115,7 @@ Here is the list of all available query parameters:
 
 # Limiting cities by city population
 
-For example you need the search to be done by taking in account cities with the population >= 10000 only. Then add **&population=10000** to the base url.
+For example you need the search to be done by taking in account cities with the population >= 10000 only. Adding **&population=10000** to the base url will do the job.
 
 # Using with Ajax.
 
