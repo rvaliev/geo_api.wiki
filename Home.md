@@ -113,6 +113,12 @@ Here is the list of all available query parameters:
 *  **getAllCountries** — just returns list of all countries (using this query the data parameter is not required)
 
 
+# Limiting cities by city population
+
+If you want to limit cities founded by city population add &population=[amount] to the base url.
+
+For example you need the search to be done by taking in account cities with the population >= 10000. Then add **&population=10000** to the base url.
+
 # Using with Ajax.
 
 If you want to use this API with jQuery's getJSON(), be sure to add **&jsoncallback=?** to the base URL.
