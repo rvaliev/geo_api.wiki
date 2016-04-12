@@ -4,18 +4,25 @@
 _**NOTE: This api is currently in dev mode — don't use it in production.**_
 ***
 
-Firstly, you need to get an API key (link will be available soon).
+Firstly, you need to get an API key [HERE](http://geoapi.ruslan.im).
 
-Then you can use a base url to get json formatted data. (A base URL will do a search by city name in English)
+There are two ways to search for data:
 
-`http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&data=London`
+1. Using autocomplete
+2. Using a full match pattern
+
+# Using autocomplete.
+
+For search data by autocompletion use following base URL:
+
+`http://geoapi.ruslan.im/v1/autocomplete.php?key=YOUR_API_KEY&data=London`
 
 There are 2 required parameters:
 *  key — stands for your API key
 *  data — stands for search data
 
 
-Response is in JSON format and the JSON decoded output will look like this:
+The response will be in JSON format and the JSON decoded output will look like this:
 
 ``````Array
 (
@@ -40,11 +47,11 @@ Response is in JSON format and the JSON decoded output will look like this:
             [is_independent] => Yes
         ) ... ... ...
 ``````
- As you can see there are 17 fields within each array. If you wish to disable some of the fields, then you need to modify a base URL.
+There are 17 fields within each array. If you wish to disable some of the fields, then you need to modify the base URL.
 
 For example you don't need **[alternative_names]**, **[latitude]** and **[longitude]**. So the URL will look like this:
 
-`http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
+`http://geoapi.ruslan.im/v1/autocomplete.php?key=YOUR_API_KEY&data=London&altNames=false&cityLatitude=false&cityLongitude=false`
 
 Here is the list of all available parameters:
 *  **cityId** — responsible for [id], which represents an internal record id
@@ -65,21 +72,16 @@ Here is the list of all available parameters:
 *  **isIndependent** — responsible for [is_independent], which represents a country status, based on the CIA World Factbook
 
 
-# Querying.
+## Querying in autocomplete.
 
-By default all data is being found by name of the city. If, however, there's need to find data by anther parameter, you can add query parameter to the base URL.
+By default all data is being found by name of the city in English. If, however, there's need to find data by another parameter, you can add **query** parameter to the base URL.
 
 For example you want find all cities by alternative name, so your url should look like this:
 
-`http://geoapi.ruslan.im/data.php?key=YOUR_API_KEY&query=findCitiesByAltName&data=Москва`
+`http://geoapi.ruslan.im/v1/autocomplete.php?key=YOUR_API_KEY&query=findCitiesByAltName&data=Москва`
 
-Here is the list of all available query parameters:
+There is just 1 extra query available in autocompletion mode: **findCitiesByAltName**
 
-*  **findCitiesByCountryName** — finds all cities by country name
-*  **findCitiesByCountryCode** — finds all cities by country code
-*  **findCitiesByAltName** — finds all cities by alternative name
-
-
-# Using with Ajax.
+## Using with Ajax.
 
 If you want to use this API with jQuery's getJSON(), be sure to add **&jsoncallback=?** to the base URL.
